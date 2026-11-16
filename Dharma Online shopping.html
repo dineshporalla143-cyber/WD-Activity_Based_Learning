@@ -1,0 +1,279 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Shopping Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #232f3e;
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        /* Search Box */
+        .search {
+            text-align: center;
+            padding: 15px;
+            background-color: white;
+        }
+
+        .search input {
+            padding: 10px;
+            width: 60%;
+        }
+
+        /* Promotional Banner */
+        .banner {
+            background-color: #ff9900;
+            text-align: center;
+            padding: 30px;
+            color: white;
+        }
+
+        .banner h1 {
+            margin: 5px;
+        }
+
+        /* Product Section */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product {
+            background-color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .product:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 10px gray;
+        }
+
+        .product img {
+            width: 150px;
+            height: 130px;
+            object-fit: contain;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .discount {
+            color: red;
+        }
+
+        button {
+            background-color: #ff9900;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: orange;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #232f3e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Mobile Responsive Design */
+        @media (max-width: 600px) {
+            .products {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>Dharma shopsy </h2>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#categories">Categories</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Search Bar -->
+    <div class="search">
+        <input type="text" placeholder="Search for products...">
+        <button>Search</button>
+    </div>
+
+    <!-- Promotional Banner -->
+    <div class="banner">
+        <h1>Big Shopping Sale!</h1>
+        <p>Get up to 50% OFF on selected products</p>
+        <button>Shop Now</button>
+    </div>
+
+    <!-- Product Categories -->
+    <h2 id="categories" style="text-align:center;">
+        Product Categories
+    </h2>
+
+    <p style="text-align:center;">
+        Electronics | Fashion | Accessories
+    </p>
+
+    <!-- Products -->
+    <h2 id="products" style="text-align:center;">
+        Our Products
+    </h2>
+
+    <div class="products">
+
+        <!-- Product 1 -->
+        <div class="product">
+            <img src="https://cfm-resources.oss-us-east-1.aliyuncs.com/uploads/20241017/f30a325f-4f1c-499a-9075-3c76369626cb.png?w=0&h=0"=Headphones"
+                 alt="Headphones">
+
+            <h3>Headphones</h3>
+            <p>Category: Electronics</p>
+            <p>Good quality sound headphones.</p>
+            <p>Rating: ⭐⭐⭐⭐☆</p>
+            <p class="price">₹999</p>
+            <p class="discount">20% OFF</p>
+            <button onclick="alert('Headphones added to cart!')">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product">
+            <img src="https://www.agptek.com/wp-content/uploads/2021/04/FT10B-1-4-1024x1024.jpg"
+                 alt="Smart Watch">
+
+            <h3>Smart Watch</h3>
+            <p>Category: Electronics</p>
+            <p>Track time and daily activities.</p>
+            <p>Rating: ⭐⭐⭐⭐⭐</p>
+            <p class="price">₹1,499</p>
+            <p class="discount">30% OFF</p>
+            <button onclick="alert('Smart Watch added to cart!')">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product">
+            <img src="https://balistarisland.com/wp-content/uploads/2016/03/sportshoes.jpeg"=Shoes"
+                 alt="Shoes">
+
+            <h3>Sports Shoes</h3>
+            <p>Category: Fashion</p>
+            <p>Comfortable shoes for daily use.</p>
+            <p>Rating: ⭐⭐⭐⭐☆</p>
+            <p class="price">₹799</p>
+            <p class="discount">15% OFF</p>
+            <button onclick="alert('Sports Shoes added to cart!')">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product">
+            <img src="https://m.media-amazon.com/images/I/71cgo7FXjTL.jpg"=Backpack"
+                 alt="Backpack">
+
+            <h3>Backpack</h3>
+            <p>Category: Accessories</p>
+            <p>Useful for college and travel.</p>
+            <p>Rating: ⭐⭐⭐⭐⭐</p>
+            <p class="price">₹599</p>
+            <p class="discount">25% OFF</p>
+            <button onclick="alert('Backpack added to cart!')">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product">
+            <img src="https://m.media-amazon.com/images/I/61JUgVOwa4L._AC_SL1500_.jpg"
+                 alt="Keyboard">
+
+            <h3>Computer Keyboard</h3>
+            <p>Category: Electronics</p>
+            <p>Simple keyboard for computer use.</p>
+            <p>Rating: ⭐⭐⭐⭐☆</p>
+            <p class="price">₹499</p>
+            <p class="discount">10% OFF</p>
+            <button onclick="alert('Keyboard added to cart!')">
+                Add to Cart
+            </button>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/6/319697146/OK/IE/QH/191539896/pan-india-custom-t-shirt-printing-service-1000x1000.jpg"
+                 alt="T-Shirt">
+
+            <h3>T-Shirt</h3>
+            <p>Category: Fashion</p>
+            <p>Casual cotton T-shirt.</p>
+            <p>Rating: ⭐⭐⭐⭐⭐</p>
+            <p class="price">₹3999</p>
+            <p class="discount">20% OFF</p>
+            <button onclick="alert('T-Shirt added to cart!')">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>Dharma shopsy Online Shopping Website</p>
+        <p>Email: support@Dharma shopsy.com</p>
+        <p>© 2026 Dharma shopsy . All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+```
