@@ -1,0 +1,309 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie's Restaurant</title>
+
+    <style>
+        /* Basic Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fffaf0;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #8b0000;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        /* Home Section */
+        .home {
+            height: 400px;
+            background: linear-gradient(
+                rgba(0,0,0,0.5),
+                rgba(0,0,0,0.5)
+            ),
+            url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4")
+            center/cover;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .home h2 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: #ff4500;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn:hover {
+            background-color: #cc3700;
+        }
+
+        /* Menu Section */
+        .menu {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .menu h2 {
+            font-size: 32px;
+            color: #8b0000;
+            margin-bottom: 30px;
+        }
+
+        .food-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .food-card {
+            background-color: white;
+            width: 250px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            padding-bottom: 20px;
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .food-card h3 {
+            margin: 15px 0;
+            font-size: 22px;
+        }
+
+        .food-card p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            color: #8b0000;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* About Section */
+        .about {
+            background-color: #ffe4c4;
+            padding: 50px 10%;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #8b0000;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 40px;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: #8b0000;
+            margin-bottom: 20px;
+        }
+
+        .contact p {
+            margin: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #8b0000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile Responsive Design */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+                font-size: 14px;
+            }
+
+            .home h2 {
+                font-size: 30px;
+            }
+
+            .home p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Foodie's</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <h2>Welcome to Foodie's Restaurant</h2>
+        <p>Delicious Food, Wonderful Experience!</p>
+        <a href="#menu" class="btn">Explore Menu</a>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <h2>Our Special Menu</h2>
+
+        <div class="food-container">
+
+            <!-- Food Item 1 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38"
+                     alt="Pizza">
+
+                <h3>Cheese Pizza</h3>
+                <p>Delicious cheese pizza</p>
+                <p class="price">₹199</p>
+                <button class="btn" onclick="orderFood('Cheese Pizza')">
+                    Order Now
+                </button>
+            </div>
+
+            <!-- Food Item 2 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+                     alt="Burger">
+
+                <h3>Classic Burger</h3>
+                <p>Fresh and tasty burger</p>
+                <p class="price">₹149</p>
+                <button class="btn" onclick="orderFood('Classic Burger')">
+                    Order Now
+                </button>
+            </div>
+
+            <!-- Food Item 3 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624"
+                     alt="Noodles">
+
+                <h3>Veg Noodles</h3>
+                <p>Hot and spicy noodles</p>
+                <p class="price">₹129</p>
+                <button class="btn" onclick="orderFood('Veg Noodles')">
+                    Order Now
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Our Restaurant</h2>
+
+        <p>
+            Foodie's Restaurant provides delicious and fresh food
+            for everyone. We use quality ingredients and prepare
+            every dish with love and care.
+            Visit us with your family and friends!
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Address: Vijayawada, Andhra Pradesh</p>
+        <p>Phone: +91 93819 20927</p>
+        <p>Email: foodies@gmail.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Foodie's Restaurant. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        function orderFood(foodName) {
+            alert("Thank you for choosing " + foodName +
+                  "! Your order has been received.");
+        }
+    </script>
+
+</body>
+</html>
+```
